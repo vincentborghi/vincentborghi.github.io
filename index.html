@@ -163,7 +163,7 @@
   <main class="container my-5">
     <div class="section-title">
       <span>Available Applications</span>
-      <span class="badge bg-secondary rounded-pill" id="appCountBadge">5</span>
+      <span class="badge bg-secondary rounded-pill" id="appCountBadge">6</span>
     </div>
 
     <div class="row g-4" id="appsContainer">
@@ -275,6 +275,35 @@
         </div>
       </div>
 
+      <!-- contextmenu -->
+      <div class="col-md-6 col-lg-4 app-item" data-repo="contextmenu">
+        <div class="app-card">
+          <div>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <div class="app-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="4" y="1.5" width="16" height="21" rx="7" fill="#16a34a"/>
+                  <path d="M12.8 3.2 H13.5 A4.8 4.8 0 0 1 18.3 8 V10.8 H12.8 Z" fill="#ffffff"/>
+                </svg>
+              </div>
+              <span class="badge bg-light text-success border border-success-subtle">Chrome Extension</span>
+            </div>
+            <h2 class="app-title"><a href="https://github.com/vincentborghi/contextmenu" target="_blank" rel="noopener" class="app-title-link">contextmenu</a></h2>
+            <p class="app-desc">Customizable right-click context menu for Chrome with user-defined contextual searches, drag-and-drop reordering, and sync storage.</p>
+          </div>
+          <div class="card-footer-actions">
+            <a href="https://github.com/vincentborghi/contextmenu#readme" class="btn-readme" target="_blank" rel="noopener" title="View README documentation on GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="currentColor" class="bi bi-file-text" viewBox="0 0 16 16">
+                <path d="M5 4a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm-.5 2.5A.5.5 0 0 1 5 6h6a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zM5 8a.5.5 0 0 0 0 1h6a.5.5 0 0 0 0-1H5zm0 2a.5.5 0 0 0 0 1h3a.5.5 0 0 0 0-1H5z"/>
+                <path d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2zm10-1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1z"/>
+              </svg>
+              Readme
+            </a>
+            <a href="https://github.com/vincentborghi/contextmenu" target="_blank" rel="noopener" class="btn-launch" style="background: #16a34a;" title="View repository on GitHub">View Repo ➔</a>
+          </div>
+        </div>
+      </div>
+
       <!-- GitHub Profile Card -->
       <div class="col-md-6 col-lg-4 app-item">
         <div class="app-card">
@@ -368,7 +397,7 @@
       .then(repos => {
         if (!Array.isArray(repos)) return;
         const container = document.getElementById("appsContainer");
-        const knownRepos = new Set(["cpubench", "pulser", "uext", "vancompare", "vincentborghi.github.io"]);
+        const knownRepos = new Set(["cpubench", "pulser", "uext", "contextmenu", "vancompare", "vincentborghi.github.io"]);
 
         repos.forEach(repo => {
           if (repo.has_pages && !knownRepos.has(repo.name)) {
